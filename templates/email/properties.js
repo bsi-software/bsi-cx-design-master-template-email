@@ -233,6 +233,10 @@ module.exports = {
   // Elements using baseMarginBottom: images, cta (left, center, right), divider, event, header image, pre-header, highlighted content, news snippet, social media follow, table, text, titles
   baseMarginBottom: 12,
 
+  // Inner margin bottom in px -> Spacing below inner image-element
+  // Elements using imgInnerMarginBottom: image
+  imgInnerMarginBottom: 6,
+
   // Padding top, right, bottom and left in px -> Spacing around column elements
   // Elements using columnPadding: 1 column, 2 columns, 2 columns ratio 1:2, 2 columns ratio 2:1, 3 columns
   columnPadding: 10,
