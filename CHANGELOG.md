@@ -6,7 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Next
+
+
+## [1.2.8] - 08.12.2026
 * Add property for inner margin bottom of image
+
+[1.2.8]: https://github.com/bsi-software/bsi-cx-design-master-template-email/releases/tag/1.2.8
 
 
 ## [1.2.7] - 16.11.2026
